@@ -15,7 +15,7 @@ Static-analysis notes and patched APKs for **Chuckle for Twitter/X 1.1.1**
 
 | File | Size | Description |
 |---|---|---|
-| `Chuckle-1.1.1-zh-v2.apk` | 56.6 MB | Patched + Chinese localization (recommended) |
+| `Chuckle-1.1.1-zh.apk` | 56.6 MB | Patched + Chinese localization (recommended) |
 | `Chuckle-1.1.1-patched.apk` | 55.6 MB | Patched only, English UI |
 
 Both are **standalone single APKs** — arm64-v8a native libraries and the
